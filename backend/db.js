@@ -3,11 +3,14 @@ require('dotenv').config();
 
 // .env dosyasındaki bilgileri kullanarak veritabanı bağlantı havuzu oluşturuyoruz
 const pool = new Pool({
-    user: process.env.DB_USER,
-    password: process.env.DB_PASSWORD,
-    host: process.env.DB_HOST,
-    port: process.env.DB_PORT,
-    database: process.env.DB_DATABASE
+  user: process.env.DB_USER,
+  host: process.env.DB_HOST,
+  database: process.env.DB_DATABASE,
+  password: process.env.DB_PASSWORD,
+  port: process.env.DB_PORT,
+  ssl: {
+    rejectUnauthorized: false
+  }
 });
 
 // Bağlantıyı test edelim (Terminalde hata olup olmadığını görmek için)
