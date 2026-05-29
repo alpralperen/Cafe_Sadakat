@@ -56,7 +56,7 @@ const processQrCode = async (token) => {
   try {
     // Backend'deki büyük transaction rotamıza istek atıyoruz
     const response = await axios.post(
-      "http://cafe-sadakat.vercel.app/api/qrs/scan",
+      "https://cafe-sadakat.vercel.app/api/qrs/scan",
       {
         token: token,
         user_id: currentUserId,

@@ -61,7 +61,7 @@ const handleLogin = async () => {
 
   try {
     const response = await axios.post(
-      "http://cafe-sadakat.vercel.app/api/admins/login",
+      "https://cafe-sadakat.vercel.app/api/admins/login",
       {
         username: username.value,
         password: password.value,

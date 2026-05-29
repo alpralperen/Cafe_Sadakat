@@ -80,7 +80,7 @@ const generateQR = async () => {
 
   try {
     const response = await axios.post(
-      "http://cafe-sadakat.vercel.app/api/admins/generate-qr",
+      "https://cafe-sadakat.vercel.app/api/admins/generate-qr",
       {
         coffee_amount: coffeeAmount.value,
       },

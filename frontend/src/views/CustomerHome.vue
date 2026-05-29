@@ -75,7 +75,7 @@ const currentUserId = 1;
 const fetchUserData = async () => {
   try {
     const response = await axios.get(
-      `http://cafe-sadakat.vercel.app/api/users/${currentUserId}`,
+      `https://cafe-sadakat.vercel.app/api/users/${currentUserId}`,
     );
     userData.value = response.data;
   } catch (error) {
@@ -97,7 +97,7 @@ const consumeCoffee = async () => {
 
   try {
     const response = await axios.post(
-      "http://cafe-sadakat.vercel.app/api/users/consume-coffee",
+      "https://cafe-sadakat.vercel.app/api/users/consume-coffee",
       {
         user_id: currentUserId,
       },
